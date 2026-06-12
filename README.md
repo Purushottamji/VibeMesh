@@ -6,10 +6,10 @@ A modern, high-performance, and visually stunning social media mobile applicatio
 
 ## 🛠️ Tech Stack & Architecture
 
-*   **Frontend Framework:** Flutter (Cross-Platform Android & iOS)
+*   **Frontend Framework:** Flutter (Cross-Platform Android)
 *   **Programming Language:** Dart
 *   **State Management:** Provider Architecture (Decoupled & Predictable State)
-*   **Network Client:** Http / Dio (REST API Integration)
+*   **Network Client:** Dio (REST API Integration)
 *   **Backend Support:** Node.js, Express, MySQL (Hosted on Railway/Render)
 *   **DevOps / CI-CD:** Google Cloud Service Account Authentication (Play Store Pipeline readiness)
 
